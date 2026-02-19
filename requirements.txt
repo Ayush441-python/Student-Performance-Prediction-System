@@ -1,0 +1,11 @@
+ipykernel
+setuptools
+numpy
+pandas 
+matplotlib
+seaborn
+scikit-learn
+dill
+flask
+streamlit
+xgboost

@@ -1,0 +1,1 @@
+## The Student Performance Predictor System is a Machine Learning project that predicts a student’s academic performance based on factors such as demographic information, parental education, and test preparation. This helps identify students who may need additional academic support.
